@@ -3,8 +3,9 @@
 
 ###  1. Summary
 
-Multi-Agent Reinforcement Learning (MARL) is a branch of reinforcement learning (RL) that deals with environments where multiple agents interact with each other and the environment. In such settings, each agent learns to maximize its own cumulative reward, but the presence of other agents introduces complexity, such as cooperation or competition. MARL is particularly important in systems like autonomous vehicles, swarm robotics, and distributed resource management.
+Multi-Agent Reinforcement Learning (MARL) is a branch of reinforcement learning which deals with multiple agents interacting with each other and in the respective environment. In MARL each agent in the environment learns to maximize its own cumulative reward, but since there are multiple other agents in the same environment, it causes a complexity for cooperation. In fields like autonomous robotics, swarm robotics and resource management MARL is important. 
 
+There are two approaches in MARL, which are centralized and decentralized learning. In centralized MARL, the learner has access to all the agents observations and actions, which allows more coordinated and efficient learning. But in the presence of multiple agents, this approach may not be scalable as the number of agents increases. Contrastively in a decentralized MARL, each of the agent uses only its local observations and actions therefore it learns and acts independently. Though method is more scalable but has few drawback or challenges such as non-stationarity, where the environment changes as other agents learn and adapt.
 
 ### 2. Formal Definition
 ...
