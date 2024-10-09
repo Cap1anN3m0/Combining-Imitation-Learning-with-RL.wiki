@@ -18,8 +18,8 @@ There are two approaches in MARL, which are centralized and decentralized learni
 
 ...
 ### 5. Variants
-1. Centralized Training and Execution (CTE)
-a. Centralized Q Learning
+## 1. Centralized Training and Execution (CTE)
+# a. Centralized Q Learning
 •	Paper: “Playing Atari with Deep Reinforcement Learning" by Volodymyr Mnih et al.
 In this paper a deep convolutional neural network is used to approximate the Q value function. The model is centrally trained to learn policies from the raw pixel input (end to end without any handcrafted features) and rewards with also a centralized execution. Here past actions are stored and the model learn from it to improve the training stability
 2. Centralized Training for Decentralized Execution (CTDE)
