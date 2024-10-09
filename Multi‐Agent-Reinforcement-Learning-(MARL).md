@@ -18,8 +18,17 @@ There are two approaches in MARL, which are centralized and decentralized learni
 
 ...
 ### 5. Variants
+1. Centralized Training and Execution (CTE)
+a. Centralized Q Learning
+•	Paper: “Playing Atari with Deep Reinforcement Learning" by Volodymyr Mnih et al.
+In this paper a deep convolutional neural network is used to approximate the Q value function. The model is centrally trained to learn policies from the raw pixel input (end to end without any handcrafted features) and rewards with also a centralized execution. Here past actions are stored and the model learn from it to improve the training stability
+2. Centralized Training for Decentralized Execution (CTDE)
+a. Centralized Critic with Decentralized Actors (CCDA)
+•	Paper: "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments" by Ryan Lowe et al. (2017)
+This paper implements a Multi-Agent Deep Deterministic Policy Gradient and uses a centralized critic to evaluate actions during training and each agent learns its own decentralized policy. This allows the agents to use global information during training but act independently using local information during deployment. This method is designed to work well in both competitive and cooperative tasks.
+b. Centralized Value Function with Decentralized Policies
+3. Decentralized Training and Execution (DTE)
 
-...
 
 ### 6. Applications
 
