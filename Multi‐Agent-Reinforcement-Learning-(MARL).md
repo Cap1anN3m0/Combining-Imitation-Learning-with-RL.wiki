@@ -1,17 +1,17 @@
 #  **Multi-Agent Reinforcement Learning (MARL) – Centralized and Decentralized**
 
 
-###  1. Summary
+##  1. Summary
 
 Multi-Agent Reinforcement Learning (MARL) is a branch of reinforcement learning which deals with multiple agents interacting with each other and in the respective environment. In MARL each agent in the environment learns to maximize its own cumulative reward, but since there are multiple other agents in the same environment, it causes a complexity for cooperation. In fields like autonomous robotics, swarm robotics and resource management MARL is important. 
 
 There are two approaches in MARL, which are centralized and decentralized learning. In centralized MARL, the learner has access to all the agents observations and actions, which allows more coordinated and efficient learning. But in the presence of multiple agents, this approach may not be scalable as the number of agents increases. Contrastively in a decentralized MARL, each of the agent uses only its local observations and actions therefore it learns and acts independently. Though method is more scalable but has few drawback or challenges such as non-stationarity, where the environment changes as other agents learn and adapt. 
 
-### 2. Formal Definition
+## 2. Formal Definition
 Multi-Agent Reinforcement Learning[14] is defined as a reinforcement learning framework where multiple agents interact within the same environment at the same time and learn policies by maximizing the individual or a cumulative reward. The learning process in MARL is affected not only by the environment but also by the actions of the other agents, making it a complex decision making problem.
 Multi-Agent Reinforcement Learning (MARL) can be done in two ways: centralized or decentralized. In a centralized approach, one system learns the policies for all the agents together. In a decentralized approach, each agent learns its own strategy based on what it observes and how it interacts with others.
 
-## Key Formula Similarities:
+### Key Formula Similarities:
 
 ### Objective Function:
 Both centralized and decentralized MARL aim to maximize the expected cumulative reward:
@@ -33,7 +33,7 @@ Q_i(o_i, a_i) = E[ Σ_{t=0}^{∞} γ^t r_{i,t} | o_i,t = o_i, a_i,t = a_i ]
 
 ---
 
-## Small Differences:
+### Small Differences:
 
 ### Policy:
 - **Centralized MARL**: Joint policy π(a | o) governs the actions of all agents based on the joint observation space o.
@@ -52,7 +52,7 @@ which depends only on its own actions and observations.
 - **Decentralized MARL**: Both training and execution are independent for each agent, with no access to joint information.
 
 
-### 3. Overview of Key Results  
+## 3. Overview of Key Results  
 
 * **"Learning Multiagent Communication with Backpropagation" (Sukhbaatar et al., 2016)[1]**
 This paper implements a simple neural network to learn communication protocol alongside the policy for each agent. Each agent optimizes the communication protocol while cooperatively performing the tasks and demonstrating that model with communication protocol learned from a neural network is better.  
@@ -66,7 +66,7 @@ In this paper, QMIX algorithm is implemented to learn rich joint action-value fu
 
 
 
-### 4. Relation to Decision-Making in Robotics  
+## 4. Relation to Decision-Making in Robotics  
   
 Multi-Agent Reinforcement Learning (MARL) plays a significant role in decision-making processes in robotics,  
   
@@ -76,7 +76,7 @@ Multi-Agent Reinforcement Learning (MARL) plays a significant role in decision-m
 
 **Cooperative and Competitive Decision Making**: MARL provides frameworks for agents to work both in cooperative and competitive environments. In a cooperative setup, the agents learn how to coordinate with others and take actions that maximize the shared reward. Though the policies are learned individually, an agent also considers the actions of others resulting in a shared decision making. In a competitive setup, each agent learns policies to outperform other agents.
 
-### 5. Variants
+## 5. Variants
 #### 1. Centralized Training and Execution (CTE)
 ##### a. Centralized Q Learning
 * Paper: “Playing Atari with Deep Reinforcement Learning" by Volodymyr Mnih et al. [7]  
@@ -97,13 +97,13 @@ This paper introduces QMIX, a CTDE approach that works by breaking down the glob
 This paper proposes a method where decentralized agents learn to communicate with with each other during both training and execution phases. It explores how communication naturally develops among agents when they work together in decentralized environments. The study introduces two methods: Reinforced Inter-Agent Learning (RIAL) and Differentiable Inter-Agent Learning (DIAL). These approaches focus on using deep learning to enable agents to learn how to communicate effectively as they complete cooperative tasks.  
 
 
-### 6. Applications  
+## 6. Applications  
 Here are some applications of Multi-Agent Reinforcement Learning (MARL),  
 * **Autonomous Vehicle:** MARL has been widely implemented in many autonomous vehicle systems, where self-driving cars should coordinate effectively to prevent collisions, improve traffic efficiency, and navigate through complex driving environments. The paper [11] deals with MARL to handle large-scale real-world tasks. It discusses about challenges when applying to large scale systems like difficulties in reliable and complex communication in dynamic tasks. 
 * **Swarm Robotics:** Swarm robotics is also one of the main applications of MARL. The paper [12] addresses how deep RL can be applied to control swarm systems, mainly on tasks like multi-agent pursuit and evasion in grid-world scenarios. The work applies various MARL approaches such as hysteretic Q-learning and centralized control via mean-field approximations.
 * **Traffic Management:** Another application is using MARL for optimizing traffic flow and signal control in road networks- for managing autonomous vehicle traffic at intersections. The paper [13] investigates how MARL could optimize traffic flow by coordinating autonomous vehicles at intersections, using methods like Multi-Agent Advantage Actor-Critic. 
 
-### 7. References
+## 7. References
 1. Sukhbaatar, S., Szlam, A., & Fergus, R. (2016a). Learning Multiagent Communication with Backpropagation. arXiv (Cornell University). https://doi.org/10.48550/arxiv.1605.07736
 2. Christianos, F., Schäfer, L., & Albrecht, S., V. (2020a). Shared Experience Actor-Critic for Multi-Agent Reinforcement learning. arXiv (Cornell University). https://doi.org/10.48550/arxiv.2006.07169 
 3. RRashid, T., Samvelyan, M., Schroeder, D. W. C., Farquhar, G., Foerster, J., & Whiteson, S. (2018c). QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning. arXiv (Cornell University). https://doi.org/10.48550/arxiv.1803.11485 
