@@ -47,10 +47,10 @@ The Q-function represents the expected cumulative reward from a specific observa
 
 ### Reward:
 - **Centralized MARL**: The reward is often a global reward shared across agents, or it can be a sum of individual rewards:
-R(o, a) = Σ_{i=1}^{N} r_i(o_i, a_i)
+![centralized reward](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(4).png)
 
 - **Decentralized MARL**: Each agent i maximizes its local reward:
-r_i(o_i, a_i)
+![decentralized reward](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(5).png)
 which depends only on its own actions and observations.
 
 ### Training & Execution:
