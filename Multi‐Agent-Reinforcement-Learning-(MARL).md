@@ -25,7 +25,7 @@ Both centralized and decentralized MARL aim to maximize the expected cumulative 
 
 ### Q-Function:
 The Q-function represents the expected cumulative reward starting from a specific state (or observation) and action.
-![](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image(1).png)
+![Q funtion formula](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(1).png)
 
 
 - **Centralized MARL**: Uses a joint Q-function for all agents:
