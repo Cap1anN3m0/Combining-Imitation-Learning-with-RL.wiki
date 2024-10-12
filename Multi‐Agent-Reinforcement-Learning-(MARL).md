@@ -17,6 +17,7 @@ In centralized MARL, the learning process considers the joint actions and observ
 
 Key Formulas:
 Joint Action Space:
+
 𝑎
 =
 𝑎
@@ -29,52 +30,36 @@ Joint Action Space:
 ×
 𝑎
 𝑁
-𝑎=𝑎 
-1
-​
- ×𝑎 
-2
-​
- ×⋯×𝑎 
-N
+
 ​
  
 This represents the set of all possible actions taken by 
 𝑁
-N agents, where 
+ agents, where 
 𝑎
 𝑖
-𝑎 
-i
+
 ​
   is the action space for agent 
-𝑖
-i.
+𝑖.
 
 Joint Observation Space:
-𝑂
+𝑜
 =
-𝑂
+𝑜
 1
 ×
-𝑂
+𝑜
 2
 ×
 ⋯
 ×
-𝑂
+𝑜
 𝑁
-O=O 
-1
-​
- ×O 
-2
-​
- ×⋯×O 
-N
+
 ​
  
-Similar to the action space, the observation space considers the set of all observations by the agents.
+Similarly  to the action space, the observation space considers the set of all observations by the agents.
 
 Joint Policy:
 𝜋
