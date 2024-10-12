@@ -14,17 +14,17 @@ Multi-Agent Reinforcement Learning (MARL) can be done in two ways: centralized o
 ### Key Formula Similarities:
 
 ### Objective Function:
-Both centralized and decentralized MARL aim to maximize the expected cumulative reward:
+Both the centralized and decentralized MARL aims to maximize the expected cumulative reward which is expressed as:
 
 ![Cumulative Reward Formula](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image.png)
 
 
-- **Centralized MARL**: Maximizes this objective based on joint actions a = (a_1, a_2, ..., a_N) and joint observations o = (o_1, o_2, ..., o_N).
+- **Centralized MARL**: Maximizes the reward based on joint actions a = (a_1, a_2, ..., a_N) and joint observations o = (o_1, o_2, ..., o_N).
 
-- **Decentralized MARL**: Each agent maximizes its own version of this objective based on individual actions a_i and observations o_i.
+- **Decentralized MARL**: Each agent maximizes its own version of the rewards based on their respective individual actions a_i and observations o_i.
 
 ### Q-Function:
-The Q-function represents the expected cumulative reward starting from a specific state (or observation) and action.
+The Q-function represents the expected cumulative reward from a specific observation and action. The Q-function can be represented by:
 
 ![Q funtion formula](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(1).png)
 
@@ -33,11 +33,11 @@ The Q-function represents the expected cumulative reward starting from a specifi
 
 ![Q funtion formula centralized](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(2).png)
 
-- **Decentralized MARL**: Each agent i uses an individual Q-function:
+- **Decentralized MARL**: Here each agent i, uses an individual Q-function:
 
 ![Q funtion formula decentralized](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(3).png)
 
----
+
 
 ### Small Differences:
 
