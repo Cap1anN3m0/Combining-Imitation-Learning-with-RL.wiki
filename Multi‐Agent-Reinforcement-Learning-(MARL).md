@@ -43,7 +43,8 @@ The Q-function represents the expected cumulative reward from a specific observa
 
 ### Policy:
 - **Centralized MARL**: Joint policy π(a | o) governs the actions of all agents based on the joint observation space o.
-- **Decentralized MARL**: Each agent follows its own individual policy π_i(a_i | o_i), independent of the other agents' observations.
+- **Decentralized MARL**: Each agent follows its own individual policy ![indiviual policy](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(6).png)
+, independent of the other agents' observations.
 
 ### Reward:
 - **Centralized MARL**: The reward is often a global reward shared across agents, or it can be a sum of individual rewards:
