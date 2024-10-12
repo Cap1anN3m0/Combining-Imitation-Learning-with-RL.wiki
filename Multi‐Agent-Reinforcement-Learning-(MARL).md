@@ -49,12 +49,12 @@ This paper implements a Multi-Agent Deep Deterministic Policy Gradient and uses 
 
 ##### b. Centralized Value Function with Decentralized Policies  
 * Paper: "QMIX: Monotonic Value Function Factorization for Deep Multi-Agent Reinforcement Learning" by Tabish Rashid et al. (2018) [9]   
-This paper introduces QMIX, a CTDE approach that breaks down the joint value function into separate value functions for each agent. This enables decentralized execution while maintaining the ability to optimize the global value function effectively.
+This paper introduces QMIX, a CTDE approach that works by breaking down the global value function into individual value functions for each agent, allowing them to act independently. This approach enables decentralized execution while still optimizing the overall value function for the group as a whole.  
 
 #### 3. Decentralized Training and Execution (DTE)
 ##### a. Communication-Augmented Decentralization
 * Paper: "Learning to Communicate with Deep Multi-Agent Reinforcement Learning" by Jakob Foerster et al. (2016) [10]  
-This paper proposes a method where decentralized agents learn to communicate with one another during both training and execution phases. It investigates the emergence of communication in cooperative tasks within decentralized environments. The paper introduces Reinforced Inter-Agent Learning (RIAL) and Differentiable Inter-Agent Learning (DIAL) and attempts at learning communications with deep learning approaches.
+This paper proposes a method where decentralized agents learn to communicate with with each other during both training and execution phases. It explores how communication naturally develops among agents when they work together in decentralized environments. The study introduces two methods: Reinforced Inter-Agent Learning (RIAL) and Differentiable Inter-Agent Learning (DIAL). These approaches focus on using deep learning to enable agents to learn how to communicate effectively as they complete cooperative tasks.  
 
 
 ### 6. Applications  
