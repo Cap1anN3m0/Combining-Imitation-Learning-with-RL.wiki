@@ -55,8 +55,8 @@ The Q-function represents the expected cumulative reward from a specific observa
 which depends only on its own actions and observations.
 
 ### Training & Execution:
-- **Centralized MARL**: Training and execution can both be centralized, where joint observations and actions are used.
-- **Decentralized MARL**: Both training and execution are independent for each agent, with no access to joint information.
+- **Centralized MARL**: Both the joint and actions are used and the training and execution can both be centralized.
+- **Decentralized MARL**: Each of agents have independent training and execution and have no access to joint information. 
 
 
 ## 3. Overview of Key Results  
