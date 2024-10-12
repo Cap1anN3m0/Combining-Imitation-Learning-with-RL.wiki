@@ -19,15 +19,14 @@ Both centralized and decentralized MARL aim to maximize the expected cumulative 
 ![Cumulative Reward Formula](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image.png)
 
 
-E[ Σ_{t=0}^{∞} γ^t r_t ]
-
 - **Centralized MARL**: Maximizes this objective based on joint actions a = (a_1, a_2, ..., a_N) and joint observations o = (o_1, o_2, ..., o_N).
 
 - **Decentralized MARL**: Each agent maximizes its own version of this objective based on individual actions a_i and observations o_i.
 
 ### Q-Function:
 The Q-function represents the expected cumulative reward starting from a specific state (or observation) and action.
-Q(s,a) = E[ Σ_{t=0}^{∞} γ^t r_t | s_t = s, a_t = a ]
+![](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image(1).png)
+
 
 - **Centralized MARL**: Uses a joint Q-function for all agents:
 Q(o, a) = E[ Σ_{t=0}^{∞} γ^t r_t | o_t = o, a_t = a ]
