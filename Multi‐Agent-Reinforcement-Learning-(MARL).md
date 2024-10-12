@@ -16,7 +16,7 @@ Multi-Agent Reinforcement Learning (MARL) can be done in two ways: centralized o
 ### Objective Function:
 Both centralized and decentralized MARL aim to maximize the expected cumulative reward:
 
-![Cumulative Reward Formula](https://drive.google.com/file/d/1OdvXPckULTHDP2aHBn4Q02NEbwRKCQBt/view?usp=sharing)
+![Cumulative Reward Formula](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image.png)
 
 
 E[ Σ_{t=0}^{∞} γ^t r_t ]
