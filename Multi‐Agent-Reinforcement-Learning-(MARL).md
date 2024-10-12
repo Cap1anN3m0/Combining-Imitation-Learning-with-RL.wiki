@@ -11,32 +11,45 @@ There are two approaches in MARL, which are centralized and decentralized learni
 Multi-Agent Reinforcement Learning[14] is defined as a reinforcement learning framework where multiple agents interact within the same environment at the same time and learn policies by maximizing the individual or a cumulative reward. The learning process in MARL is affected not only by the environment but also by the actions of the other agents, making it a complex decision making problem.
 Multi-Agent Reinforcement Learning (MARL) can be done in two ways: centralized or decentralized. In a centralized approach, one system learns the policies for all the agents together. In a decentralized approach, each agent learns its own strategy based on what it observes and how it interacts with others.
 
-Key differences of centralized and decentralized MARL:
-1. Centralized MARL:
-In centralized MARL, the learning process considers the joint actions and observations of all agents. The idea is to model the environment as a single entity and use a global policy or value function to make decisions.
+## Key Formula Similarities:
 
+### Objective Function:
+Both centralized and decentralized MARL aim to maximize the expected cumulative reward:
+E[ Σ_{t=0}^{∞} γ^t r_t ]
 
-### Key Formulas
+- **Centralized MARL**: Maximizes this objective based on joint actions a = (a_1, a_2, ..., a_N) and joint observations o = (o_1, o_2, ..., o_N).
 
-#### Joint Action Space:
-A = A_1 × A_2 × ... × A_N
-This represents the set of all possible actions taken by N agents, where A_i is the action space for agent i.
+- **Decentralized MARL**: Each agent maximizes its own version of this objective based on individual actions a_i and observations o_i.
 
-#### Joint Observation Space:
-O = O_1 × O_2 × ... × O_N
-Similar to the action space, the observation space considers the set of all observations by the agents.
+### Q-Function:
+The Q-function represents the expected cumulative reward starting from a specific state (or observation) and action.
+Q(s,a) = E[ Σ_{t=0}^{∞} γ^t r_t | s_t = s, a_t = a ]
 
-#### Joint Policy:
-π(a | o)
-A joint policy defines the probability of a joint action a = (a_1, a_2, ..., a_N) given the joint observations o = (o_1, o_2, ..., o_N).
+- **Centralized MARL**: Uses a joint Q-function for all agents:
+Q(o, a) = E[ Σ_{t=0}^{∞} γ^t r_t | o_t = o, a_t = a ]
 
-#### Centralized Q-function:
-Q^π(o, a) = E[ Σ_{t=0}^{∞} γ^t r_t | o_0 = o, a_t = a ]
-The Q-function is computed for the joint observations o and the joint actions a. The function represents the expected cumulative discounted reward when following policy π.
+- **Decentralized MARL**: Each agent i uses an individual Q-function:
+Q_i(o_i, a_i) = E[ Σ_{t=0}^{∞} γ^t r_{i,t} | o_i,t = o_i, a_i,t = a_i ]
 
-#### Reward Function:
+---
+
+## Small Differences:
+
+### Policy:
+- **Centralized MARL**: Joint policy π(a | o) governs the actions of all agents based on the joint observation space o.
+- **Decentralized MARL**: Each agent follows its own individual policy π_i(a_i | o_i), independent of the other agents' observations.
+
+### Reward:
+- **Centralized MARL**: The reward is often a global reward shared across agents, or it can be a sum of individual rewards:
 R(o, a) = Σ_{i=1}^{N} r_i(o_i, a_i)
-The reward function typically aggregates the individual rewards r_i for each agent, though it can also be a global reward shared by all agents.
+
+- **Decentralized MARL**: Each agent i maximizes its local reward:
+r_i(o_i, a_i)
+which depends only on its own actions and observations.
+
+### Training & Execution:
+- **Centralized MARL**: Training and execution can both be centralized, where joint observations and actions are used.
+- **Decentralized MARL**: Both training and execution are independent for each agent, with no access to joint information.
 
 
 ### 3. Overview of Key Results  
