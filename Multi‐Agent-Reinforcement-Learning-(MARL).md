@@ -5,11 +5,235 @@
 
 Multi-Agent Reinforcement Learning (MARL) is a branch of reinforcement learning which deals with multiple agents interacting with each other and in the respective environment. In MARL each agent in the environment learns to maximize its own cumulative reward, but since there are multiple other agents in the same environment, it causes a complexity for cooperation. In fields like autonomous robotics, swarm robotics and resource management MARL is important. 
 
-There are two approaches in MARL, which are centralized and decentralized learning. In centralized MARL, the learner has access to all the agents observations and actions, which allows more coordinated and efficient learning. But in the presence of multiple agents, this approach may not be scalable as the number of agents increases. Contrastively in a decentralized MARL, each of the agent uses only its local observations and actions therefore it learns and acts independently. Though method is more scalable but has few drawback or challenges such as non-stationarity, where the environment changes as other agents learn and adapt.
+There are two approaches in MARL, which are centralized and decentralized learning. In centralized MARL, the learner has access to all the agents observations and actions, which allows more coordinated and efficient learning. But in the presence of multiple agents, this approach may not be scalable as the number of agents increases. Contrastively in a decentralized MARL, each of the agent uses only its local observations and actions therefore it learns and acts independently. Though method is more scalable but has few drawback or challenges such as non-stationarity, where the environment changes as other agents learn and adapt. 
 
 ### 2. Formal Definition
 Multi-Agent Reinforcement Learning[14] is defined as a reinforcement learning framework where multiple agents interact within the same environment at the same time and learn policies by maximizing the individual or a cumulative reward. The learning process in MARL is affected not only by the environment but also by the actions of the other agents, making it a complex decision making problem.
 Multi-Agent Reinforcement Learning (MARL) can be done in two ways: centralized or decentralized. In a centralized approach, one system learns the policies for all the agents together. In a decentralized approach, each agent learns its own strategy based on what it observes and how it interacts with others.
+
+Key differences of centralized and decentralized MARL:
+1. Centralized MARL:
+In centralized MARL, the learning process considers the joint actions and observations of all agents. The idea is to model the environment as a single entity and use a global policy or value function to make decisions.
+
+Key Formulas:
+Joint Action Space:
+𝑎
+=
+𝑎
+1
+×
+𝑎
+2
+×
+⋯
+×
+𝑎
+𝑁
+𝑎=𝑎 
+1
+​
+ ×𝑎 
+2
+​
+ ×⋯×𝑎 
+N
+​
+ 
+This represents the set of all possible actions taken by 
+𝑁
+N agents, where 
+𝑎
+𝑖
+𝑎 
+i
+​
+  is the action space for agent 
+𝑖
+i.
+
+Joint Observation Space:
+𝑂
+=
+𝑂
+1
+×
+𝑂
+2
+×
+⋯
+×
+𝑂
+𝑁
+O=O 
+1
+​
+ ×O 
+2
+​
+ ×⋯×O 
+N
+​
+ 
+Similar to the action space, the observation space considers the set of all observations by the agents.
+
+Joint Policy:
+𝜋
+(
+𝑎
+∣
+𝑜
+)
+π(a∣o)
+A joint policy defines the probability of a joint action 
+𝑎
+=
+(
+𝑎
+1
+,
+𝑎
+2
+,
+…
+,
+𝑎
+𝑁
+)
+a=(a 
+1
+​
+ ,a 
+2
+​
+ ,…,a 
+N
+​
+ ) given the joint observations 
+𝑜
+=
+(
+𝑜
+1
+,
+𝑜
+2
+,
+…
+,
+𝑜
+𝑁
+)
+o=(o 
+1
+​
+ ,o 
+2
+​
+ ,…,o 
+N
+​
+ ).
+
+Centralized Q-function:
+𝑄
+𝜋
+(
+𝑜
+,
+𝑎
+)
+=
+𝐸
+[
+∑
+𝑡
+=
+0
+∞
+𝛾
+𝑡
+𝑟
+𝑡
+∣
+𝑜
+0
+=
+𝑜
+,
+𝑎
+𝑡
+=
+𝑎
+]
+Q 
+π
+ (o,a)=E[∑ 
+t=0
+∞
+​
+ γ 
+t
+ r 
+t
+​
+ ∣o 
+0
+​
+ =o,a 
+t
+​
+ =a]
+The Q-function is computed for the joint observations 
+𝑜
+o and the joint actions 
+𝑎
+a. The function represents the expected cumulative discounted reward when following policy 
+𝜋
+π.
+
+Reward Function:
+𝑅
+(
+𝑜
+,
+𝑎
+)
+=
+∑
+𝑖
+=
+1
+𝑁
+𝑟
+𝑖
+(
+𝑜
+𝑖
+,
+𝑎
+𝑖
+)
+R(o,a)=∑ 
+i=1
+N
+​
+ r 
+i
+​
+ (o 
+i
+​
+ ,a 
+i
+​
+ )
+The reward function typically aggregates the individual rewards 
+𝑟
+𝑖
+r 
+i
+​
+  for each agent, though it can also be a global reward shared by all agents.
 
 
 ### 3. Overview of Key Results  
