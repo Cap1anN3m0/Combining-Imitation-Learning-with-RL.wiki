@@ -19,7 +19,7 @@ Both the centralized and decentralized MARL aims to maximize the expected cumula
 ![Cumulative Reward Formula](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image.png)
 
 
-- **Centralized MARL**: Maximizes the reward based on joint actions a = (a_1, a_2, ..., a_N) and joint observations o = (o_1, o_2, ..., o_N).
+- **Centralized MARL**: Maximizes the reward based on joint actions ![Joint actions](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(7).png) and joint observations ![Joint observations](https://github.com/Cap1anN3m0/Combining-Imitation-Learning-with-RL/blob/main/image%20(8).png).
 
 - **Decentralized MARL**: Each agent maximizes its own version of the rewards based on their respective individual actions a_i and observations o_i.
 
