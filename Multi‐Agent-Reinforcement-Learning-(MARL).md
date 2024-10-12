@@ -17,7 +17,6 @@ In centralized MARL, the learning process considers the joint actions and observ
 
 Key Formulas:
 Joint Action Space:
-
 𝑎
 =
 𝑎
@@ -219,6 +218,28 @@ r
 i
 ​
   for each agent, though it can also be a global reward shared by all agents.
+
+### Key Formulas
+
+#### Joint Action Space:
+A = A_1 × A_2 × ... × A_N
+This represents the set of all possible actions taken by N agents, where A_i is the action space for agent i.
+
+#### Joint Observation Space:
+O = O_1 × O_2 × ... × O_N
+Similar to the action space, the observation space considers the set of all observations by the agents.
+
+#### Joint Policy:
+π(a | o)
+A joint policy defines the probability of a joint action a = (a_1, a_2, ..., a_N) given the joint observations o = (o_1, o_2, ..., o_N).
+
+#### Centralized Q-function:
+Q^π(o, a) = E[ Σ_{t=0}^{∞} γ^t r_t | o_0 = o, a_t = a ]
+The Q-function is computed for the joint observations o and the joint actions a. The function represents the expected cumulative discounted reward when following policy π.
+
+#### Reward Function:
+R(o, a) = Σ_{i=1}^{N} r_i(o_i, a_i)
+The reward function typically aggregates the individual rewards r_i for each agent, though it can also be a global reward shared by all agents.
 
 
 ### 3. Overview of Key Results  
