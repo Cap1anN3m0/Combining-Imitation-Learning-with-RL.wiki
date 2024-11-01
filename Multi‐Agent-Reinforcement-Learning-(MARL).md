@@ -1,5 +1,5 @@
 #  **Multi-Agent Reinforcement Learning (MARL) – Centralized and Decentralized**
-
+## By, Anbarasan Kandasamy and Harshavarthan Varatharajan
 
 ##  1. Summary
 
